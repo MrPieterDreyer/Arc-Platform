@@ -48,7 +48,7 @@ jobs:
       # Provenance flag plumbing (env vars / publishConfig / .npmrc) does NOT
       # reach pnpm through changesets — releases 0.1.0–0.1.2 proved all three
       # mechanisms ship unattested artifacts.
-      - uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1
+      - uses: changesets/action@198f833dd7d863100ea6e28967bc9a9fdefadb0a # v1
         with:
           publish: pnpm changeset publish
           version: pnpm changeset version
