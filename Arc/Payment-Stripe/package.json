@@ -49,8 +49,8 @@
   },
   "peerDependencies": {
     "@arc-platform/next": "workspace:^",
-    "@stripe/react-stripe-js": "^6.6.0",
-    "@stripe/stripe-js": "^9.8.0",
+    "@stripe/react-stripe-js": "^6.8.1",
+    "@stripe/stripe-js": "^9.13.0",
     "next": "catalog:",
     "react": "catalog:"
   },
@@ -60,14 +60,14 @@
     }
   },
   "devDependencies": {
-    "@stripe/react-stripe-js": "^6.6.0",
-    "@stripe/stripe-js": "^9.8.0",
+    "@stripe/react-stripe-js": "^6.8.1",
+    "@stripe/stripe-js": "^9.13.0",
     "@types/node": "catalog:",
     "@types/react": "^19.2.15",
     "next": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
     "typescript": "catalog:",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.10"
   }
 }
